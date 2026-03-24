@@ -1,0 +1,26 @@
+nav, a{
+    display: flex;
+    flex-direction: column;
+
+}
+
+p{
+    text-align: center;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    border: 1px solid black;
+    padding: 10px;
+    margin:  auto;
+}
+input, label{
+    margin-bottom: 10px;
+}
+
+h1,h2{
+    text-align: center;
+}
